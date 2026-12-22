@@ -1,0 +1,17 @@
+{
+  "repo": "Constellation25/mybuyo-foodlion-mvp",
+  "stack": [
+    ".json(2)",
+    ".env(1)",
+    ".yml(1)",
+    ".gitignore(1)"
+  ],
+  "what_it_does": "mybuyo-foodlion-mvp\\nCygel White / FacePrintPay Inc.",
+  "file_count": 8,
+  "gh_pages_url": "https://constellation25.github.io/mybuyo-foodlion-mvp/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/mybuyo-foodlion-mvp/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/mybuyo-foodlion-mvp/README.md"
+  ],
+  "synced_at": "2026-12-21T21:14:19.388492"
+}
